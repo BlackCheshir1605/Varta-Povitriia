@@ -1,0 +1,6 @@
+{
+  "name": "Варта Повітря",
+  "description": "Інтерактивна мапа повітряних тривог з відстеженням цілей у реальному часі, оцінкою часу тривог та сповіщеннями.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
